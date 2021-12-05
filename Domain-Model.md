@@ -21,7 +21,7 @@ The `x` and `y` fields are not exposed in the json views.
 
 A planet can be soft deleted by setting the `deleted_at` field, to make it non enterable.
 
-Neighbouring planets are lazily fetched with a simple SQL query:
+Neighbouring planets are lazily fetched with a simple SQL query, optimized with the proper x and y indexes:
 
 ```ruby
 Planet.where(x: (x - 1), y: y)
