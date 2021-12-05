@@ -1,6 +1,6 @@
 # Main Domain Model
 
-All of our models have an `id`, `created_at` and `updated_at` field.
+_All of our models have an `id`, `created_at` and `updated_at` field._
 
 
 ## Gameworlds
