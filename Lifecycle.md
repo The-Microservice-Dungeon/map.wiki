@@ -12,9 +12,10 @@ This will call the `GameworldBuilder.create_regular_gameworld` method which will
 We build the planets in Memory with Hash datastructures first, and finally call the `update_all` method to insert the Gameworld, including the Planets, into the database in a single SQL query.
 
 As soon as the Gameworld is created, we return the json payload to the caller of the POST request.
+All other Gameworlds statuses are set to `"inactive"`
 
 There are several things happening asynchronously after the Gameworld is created:
 - Initialize Resources in a background worker
-  - Depending on the size of a Gameworld creating every part of it synchronosly could potentially block other processes, that's why the creation of resources is handled by a background worker.
+  - Depending on the size of a Gameworld creating every part of it synchronously could potentially block other processes, that's why the creation of resources is handled by a background worker.
 - Send out `"gameworld-created"` event
 - Send out `"spacestation-created"` events
