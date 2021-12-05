@@ -60,15 +60,15 @@ current_amount: :integer
 
 The Event Domain Models do have additional fields to properly represent the Kafka Header and Payload: `optional: transaction_id` and `version`. Each of those Models do also implement a `publish_*_event` method, which is called on the `after_create` callback.
 
-## Mining
+## Minings
 
 Whenever a mining is created it triggers side effects on the referenced resource. It subtracts the `amount_requested` from the resource's `current_amount`.
 
-## Replenishment
+## Replenishments
 
 Whenever a mining is created it triggers side effects on the referenced resource. It sets the resource's `current_amount` to the resource's `max_amount`
 
-## Exploration
+## Explorations
 
 `TODO: Is this needed anymore?`
 
