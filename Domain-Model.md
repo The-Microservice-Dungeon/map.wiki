@@ -1,8 +1,8 @@
+![](https://github.com/The-Microservice-Dungeon/map/raw/4ceb92b4bff2c108626bdacec99dc6d945e10212/docs/domain-model.png)
+
 # Main Domain Model
 
 *All of our models have an `id`, `created_at` and `updated_at` field.*
-
-![](https://github.com/The-Microservice-Dungeon/map/raw/4ceb92b4bff2c108626bdacec99dc6d945e10212/docs/domain-model.png)
 
 ## Gameworlds
 
