@@ -50,7 +50,7 @@ A Resource belongs to a Planet.
 Besides the main fields it also includes the following fields:
 
 ```ruby
-planet: :uuid
+planet_id: :uuid
 resource_type: "coal" || "iron" || "gem" || "gold" || "platin"
 max_amount: :integer
 current_amount: :integer
