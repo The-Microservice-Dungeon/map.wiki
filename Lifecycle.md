@@ -23,5 +23,8 @@ There are several things happening asynchronously after the Gameworld is created
 ## Create a new Mining
 ![](https://github.com/The-Microservice-Dungeon/map/raw/main/docs/mining-creation.png)
 
+## Create a new Replenishment
+![](https://github.com/The-Microservice-Dungeon/map/raw/main/docs/replenishment-creation.png)
+
 ## Create a new Exploration
 ![](https://github.com/The-Microservice-Dungeon/map/raw/main/docs/exploration-creation.png)
