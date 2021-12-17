@@ -19,3 +19,9 @@ There are several things happening asynchronously after the Gameworld is created
   - Depending on the size of a Gameworld creating every part of it synchronously could potentially block other processes, that's why the creation of resources is handled by a background worker.
 - Send out `"gameworld-created"` event
 - Send out `"spacestation-created"` events
+
+## Create a new Mining
+![](https://github.com/The-Microservice-Dungeon/map/raw/main/docs/mining-creation.png)
+
+## Create a new Exploration
+![](https://github.com/The-Microservice-Dungeon/map/raw/main/docs/exploration-creation.png)
