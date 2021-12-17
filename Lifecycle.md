@@ -23,6 +23,8 @@ There are several things happening asynchronously after the Gameworld is created
 ## Create a new Mining
 ![](https://github.com/The-Microservice-Dungeon/map/raw/main/docs/mining-creation.png)
 
+You can create a new Mining by calling the [`POST /planets/:planet_id/mining`](https://the-microservice-dungeon.github.io/docs/openapi/map#tag/gameworlds/paths/~minings/post) endpoint.
+
 ## Create a new Replenishment
 ![](https://github.com/The-Microservice-Dungeon/map/raw/main/docs/replenishment-creation.png)
 
