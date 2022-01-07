@@ -37,15 +37,3 @@ Additionally we publish the `resource-mined` event.
 A replenishment of a planet's resource is triggered internally by the map service. The `current_amount` of the resource is (re-)set to the `max_amount`
 
 This action publishes the `resource-replenished` event.
-
-
-## Create a new Exploration
-![](https://github.com/The-Microservice-Dungeon/map/raw/main/docs/exploration-creation.png)
-
-__This might be replaced by simply calling the [`GET /planets/:planet_id`](https://the-microservice-dungeon.github.io/docs/openapi/map#tag/planets) endpoint.__
-
-You can create a new Exploration by calling the [`POST /planets/:planet_id/exploration`](https://the-microservice-dungeon.github.io/docs/openapi/map#tag/explorations) endpoint.
-
-This action triggers the publishing of the `planet-explored` event.
-
-
