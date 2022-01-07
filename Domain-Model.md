@@ -67,9 +67,3 @@ Whenever a mining is created it triggers side effects on the referenced resource
 ## Replenishments
 
 Whenever a mining is created it triggers side effects on the referenced resource. It sets the resource's `current_amount` to the resource's `max_amount`
-
-## Explorations
-
-`TODO: Is this needed anymore?`
-
-An exploration publishes the information of a planet via the `planet-explored` event.
